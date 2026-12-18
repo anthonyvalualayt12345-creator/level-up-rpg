@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LEVEL UP RPG</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 24px;
+      background: #10111b;
+      color: #f5f5ff;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    header {
+      text-align: center;
+      padding: 25px 10px;
+    }
+
+    h1 {
+      color: #a78bfa;
+      letter-spacing: 3px;
+      font-size: 32px;
+    }
+
+    .subtitle { color: #999ab3; }
+
+    .card {
+      background: #1c1e2d;
+      border: 1px solid #34364d;
+      border-radius: 14px;
+      padding: 20px;
+      margin: 16px 0;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .stat {
+      background: #27293d;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .number {
+      display: block;
+      color: #a78bfa;
+      font-size: 25px;
+      font-weight: bold;
+      margin-top: 8px;
+    }
+
+    .bar {
+      height: 13px;
+      background: #35364b;
+      border-radius: 20px;
+      overflow: hidden;
+      margin-top: 12px;
+    }
+
+    .progress {
+      height: 100%;
+      width: 0%;
+      background: #a78bfa;
+    }
+
+    button {
+      background: #8b5cf6;
+      border: none;
+      color: white;
+      padding: 12px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover { background: #7c3aed; }
+
+    .quest {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid #34364d;
+    }
+
+    .quest:last-child { border-bottom: none; }
+
+    .reward { color: #fbbf24; }
+
+    @media (max-width: 550px) {
+      body { padding: 12px; }
+      .stats { grid-template-columns: 1fr; }
+      .quest { align-items: flex-start; }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <header>
+      <h1>LEVEL UP RPG</h1>
+      <p class="subtitle">Your journey to becoming stronger starts here.</p>
+    </header>
+
+    <section class="card">
+      <h2>PLAYER PROFILE</h2>
+      <p>Adventurer: New Player</p>
+      <p>Rank: E</p>
+      <h3>LEVEL 1</h3>
+      <p>XP: 0 / 100</p>
+      <div class="bar">
+        <div class="progress"></div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="stat">
+        <span>Strength</span>
+        <span class="number">1</span>
+      </div>
+      <div class="stat">
+        <span>Endurance</span>
+        <span class="number">1</span>
+      </div>
+      <div class="stat">
+        <span>Agility</span>
+        <span class="number">1</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>DAILY QUESTS</h2>
+
+      <div class="quest">
+        <span>Complete a training session</span>
+        <span class="reward">+30 XP</span>
+      </div>
+
+      <div class="quest">
+        <span>Practice mobility</span>
+        <span class="reward">+15 XP</span>
+      </div>
+
+      <div class="quest">
+        <span>Practice badminton</span>
+        <span class="reward">+30 XP</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>YOUR JOURNEY</h2>
+      <p>Every quest completed is another step forward.</p>
+      <button onclick="alert('Your adventure is beginning!')">
+        START YOUR JOURNEY
+      </button>
+    </section>
+  </main>
+</body>
+</html>
